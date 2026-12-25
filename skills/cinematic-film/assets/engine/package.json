@@ -1,0 +1,18 @@
+{
+  "name": "cinematic-film-engine",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "@remotion/bundler": "4.0.300",
+    "@remotion/google-fonts": "4.0.300",
+    "@remotion/renderer": "4.0.300",
+    "kokoro-js": "1.2.1",
+    "onnxruntime-node": "1.31.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.300",
+    "sharp": "0.35.6"
+  },
+  "overrides": { "sharp": "$sharp", "onnxruntime-node": "$onnxruntime-node", "@huggingface/transformers": "$@huggingface/transformers" }
+}
